@@ -1,0 +1,147 @@
+AstroRaids - Complete Instructions & Game Manual
+===============================================
+
+🚀 GAME OVERVIEW:
+----------------
+AstroRaids is a nostalgic space arcade game that merges classic Brick Breaker mechanics with Space Invaders gameplay:
+- Command a defensive paddle at the bottom of the screen
+- Fire energy bullets upward to destroy alien invaders
+- Aliens move in formation, side-to-side, dropping closer with each pass
+- Clear all aliens to advance to the next sector
+- Prevent alien forces from breaching your defensive perimeter
+
+🎨 NOSTALGIC COLOR PALETTE:
+--------------------------
+- Deep Space Background: #4C4B63
+- Matrix Green Text/UI: #F4E87C (Yellow-Gold)
+- Energy Paddle: #F72C25 (Red-Orange)
+- Alien Invaders: #FF4444 (Bright Red)
+- Plasma Bullets: #F4E87C (Yellow-Gold)
+- Sector Transition Text: #F4E87C (Yellow-Gold)
+- Border/Grid: #F72C25 (Red-Orange)
+- Special UI Elements: #EA3546 (Deep Red)
+
+🎮 CONTROLS & INTERFACE:
+-----------------------
+- MOVEMENT: Arrow Keys (◄ ►) for paddle control
+- RAPID MOVEMENT: Mouse cursor for quick positioning
+- FIRE: SPACE bar to launch plasma bullets
+- PAUSE/RESUME: S key to pause/resume gameplay
+- PLASMA BLAST: A key (when score is multiple of 1000) - clears all enemies and adds 1000 points
+- START/RESTART: SPACE key or "START MISSION" button
+- UI BUTTONS: Enhanced retro-styled control buttons
+
+📐 TECHNICAL SPECIFICATIONS:
+---------------------------
+- Canvas: Responsive 640-920px width, height ~70% of width
+- Paddle: 120px width (decreases 5px per sector), 16px height, positioned 45px from bottom
+- Plasma Bullets: 6x14px, velocity 9px/frame upward
+- Alien Formation: 38x22px entities, starts with 5 UFOs, +5 every 3 levels (max 25)
+- Spacing: 12px horizontal gap, 16px vertical gap, 20px drop distance on edge collision
+- Font: Roboto Mono for authentic retro computing feel
+
+🎯 GAMEPLAY MECHANICS:
+---------------------
+1. PADDLE CONTROL: Move horizontally within screen boundaries using arrow keys or mouse
+2. WEAPON SYSTEM: SPACE fires plasma bullets with 200ms cooldown
+3. PROJECTILE PHYSICS: Bullets travel upward, destroyed on alien contact or screen exit
+4. ALIEN BEHAVIOR: Formation moves laterally, reverses direction and drops on screen edge
+5. LIFE SYSTEM: Begin with 3 lives, lose one when aliens breach defensive line
+6. SCORING: 15 points per alien destroyed, +3 bonus points per sector level
+7. SECTOR PROGRESSION: Eliminate all aliens → advance to next sector with increased difficulty
+8. PLASMA BLAST: Available when score is multiple of 1000 - press A to clear board and gain 1000 points
+9. GAME TERMINATION: Mission fails when all lives are lost
+
+🏆 GAME RULES & OBJECTIVES:
+--------------------------
+- PRIMARY MISSION: Destroy all alien invaders in each sector
+- DEFENSIVE PRIORITY: Prevent aliens from reaching your paddle position
+- PROGRESSION: Successfully clear sectors to face increasingly challenging waves
+- HIGH SCORE: Maximize points through efficient alien elimination
+- STRATEGIC PLASMA: Use Plasma Blast wisely when overwhelmed
+
+✨ NOSTALGIC VISUAL EFFECTS:
+---------------------------
+- Pixelated text rendering with Roboto Mono font
+- Sector transition messages flash in retro yellow (#F4E87C)
+- Red-orange border (#F72C25) around play area
+- Subtle starfield background animation
+- Bright red UFOs (#FF4444) with glow effects for visibility
+- Glow effects on plasma bullets and UI text
+- 3D-style highlights on game elements
+- Retro grid overlay for authentic arcade feel
+
+🎪 SPECIAL FEATURES:
+-------------------
+- CONTROLLED DIFFICULTY: UFO count increases strategically (5 base + 5 every 3 levels, max 25)
+- ADAPTIVE PADDLE: Paddle width decreases slightly with each sector
+- PLASMA BLAST SYSTEM: Clear board ability when score reaches multiples of 1000
+- VISUAL FEEDBACK: Screen effects for level transitions and game states
+- RESPONSIVE DESIGN: Automatically adjusts to different screen sizes
+- ANTI-ALIASING DISABLED: Pure pixelated rendering for authentic retro look
+
+💡 STRATEGIC TIPS:
+-----------------
+- Utilize mouse control for rapid paddle repositioning
+- Time your shots carefully due to weapon cooldown
+- Target formation edges to slow alien descent
+- Save Plasma Blast for overwhelming situations
+- Higher sectors feature faster aliens and more UFOs
+- Maintain defensive positioning to protect against breakthrough
+
+📊 VISUAL LAYOUT DIAGRAM:
+------------------------
+[Top of Screen - Starfield Background]
+    SCORE: 000000  ◄ SECTOR 01 ►  LIVES: 3
+    ═══════════════════════════════════════
+    
+    👾 👾 👾 👾 👾  (5 UFOs Level 1)
+    👾 👾 👾 👾 👾  (10 UFOs Level 4)
+    👾 👾 👾 👾 👾  (15 UFOs Level 7)
+    👾 👾 👾 👾 👾  (20 UFOs Level 10)
+    👾 👾 👾 👾 👾  (25 UFOs Level 13+)
+    
+    [Middle Space - Combat Zone]
+           ↑ Plasma Bullets ↑
+    
+    [Bottom - Defensive Position]
+           ▄▄▄▄▄▄▄▄▄▄▄▄
+           Energy Paddle
+
+📁 TECHNICAL IMPLEMENTATION:
+---------------------------
+- File: AstroRaids.jsx (main game component)
+- Framework: React with Canvas API
+- Font: @fontsource/roboto-mono for authentic retro typography
+- Rendering: Pixelated graphics with disabled anti-aliasing
+- Dependencies: React, @fontsource/roboto-mono
+- Styling: Tailwind CSS with custom retro effects
+
+🌟 PROJECT IDENTITY:
+-------------------
+- Project Name: AstroRaids
+- Theme: Nostalgic Space Arcade
+- Aesthetic: 80s/90s retro computing with red-orange terminals
+- Typography: Roboto Mono for authentic monospace feel
+- Visual Style: Pixelated graphics with glow effects and retro UI
+
+🚀 MISSION BRIEFING:
+-------------------
+Welcome to AstroRaids, Commander! The galaxy is under siege by alien invaders.
+Your mission: Defend the perimeter using your energy paddle and plasma cannon.
+Each sector presents increasing challenges as alien forces adapt their tactics.
+Use your Plasma Blast ability wisely when the situation becomes overwhelming.
+The fate of the galaxy rests in your hands. Good luck, and may the pixels be with you!
+
+🎮 CONTROL REFERENCE:
+--------------------
+◄ ► Arrow Keys: Move Paddle
+🖱️ Mouse: Quick Positioning  
+🚀 SPACE: Fire Plasma Bullets
+⏸️ S: Pause/Resume Game
+💥 A: Plasma Blast (1000+ Score Multiples)
+🎯 Click Buttons: UI Controls
+
+═══════════════════════════════════════════════════════════════════════════════
+◄ END TRANSMISSION • ASTRORAIDS COMMAND • RETRO GAMING DIVISION • EST. 2025 ►
+═══════════════════════════════════════════════════════════════════════════════
